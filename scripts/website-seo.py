@@ -277,11 +277,14 @@ DOCS = [
     {'src': 'docs/desktop-drawer-windows.md', 'slug': 'desktop-drawer-windows', 'name': 'Desktop Drawer for Windows',
      'title': 'Desktop Drawer for Windows: a drawer on your desktop that holds files | WhimsyDesk',
      'desc': 'A free, open source wooden drawer for your Windows 10 and 11 desktop. Pull it out, drop files in, push it shut. Beta, with an installer.'},
+    {'src': 'docs/fences-for-mac.md', 'slug': 'fences-for-mac', 'name': 'Fences for Mac',
+     'title': 'Fences for Mac: what to use instead on macOS | WhimsyDesk',
+     'desc': 'Fences is Windows only. Get the same tidy Mac desktop with Stacks, tags and Dock folders, or a free app that puts your files away in a fridge.'},
 ]
 DOC_LINKS = {'faq.md': '../faq/', 'make-your-own.md': '../make-your-own/',
              'clean-up-mac-desktop.md': '../clean-up-mac-desktop/',
              'desktop-fridge-windows.md': '../desktop-fridge-windows/', 'fun-mac-desktop.md': '../fun-mac-desktop/',
-             'desktop-drawer-windows.md': '../desktop-drawer-windows/'}
+             'desktop-drawer-windows.md': '../desktop-drawer-windows/', 'fences-for-mac.md': '../fences-for-mac/'}
 
 
 def doc_href(h):

@@ -18,6 +18,7 @@ Made by Krrish Parmar, a product designer in Mumbai (https://krisby.in). MIT lic
 
 - [How to clean up your Mac desktop without losing files](https://whimsydesk.art/clean-up-mac-desktop/)
 - [Fun things to put on your Mac desktop](https://whimsydesk.art/fun-mac-desktop/)
+- [Fences for Mac: what to use instead](https://whimsydesk.art/fences-for-mac/): Fences is Windows only; Stacks, tags, Dock folders and WhimsyDesk cover the same ground on a Mac.
 - [Make your own desktop object](https://whimsydesk.art/make-your-own/): a template where you draw two pictures and set where files go. No Swift needed.
 - [FAQ](https://whimsydesk.art/faq/)
 
